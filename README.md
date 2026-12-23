@@ -100,25 +100,9 @@ DOI: https://doi.org/10.5281/zenodo.1876466
 
 This repository is governed under the **Hollow House Institute Master License Suite (HHI-MLS)**.
 
-Use, redistribution, modification, or derivative work is subject to the terms defined in:
-
-
-No rights are granted beyond those explicitly defined by HHI-MLS.
-
-
----
-
-## License
-
-This repository is governed under the **Hollow House Institute Master License Suite (HHI-MLS)**.
-
-Use, redistribution, modification, or derivative work is subject to the terms defined in:
-
+Use, redistribution, modification, or derivative work is subject to the terms defined in the [Master License Suite](https://github.com/Hollow-house-institute/Master_License_Suite), including its enforcement constraints and usage restrictions.
 
 No rights are granted beyond those explicitly defined by HHI-MLS.
-
-# LICENSING
-Enforcement constraints and usage restrictions.
 
 <!-- HHI_AUTHORITY_BLOCK_START -->
 ## Authority & Canonical References
@@ -136,17 +120,9 @@ ORCID: https://orcid.org/0009-0009-4806-1949
 Glossary Version: v1.3.0
 <!-- HHI_AUTHORITY_BLOCK_END -->
 
-https://github.com/Hollow-house-institute
-https://github.com/amypbui
-
-Amy Pierce Bui
-Hollow House Institute
-GitHub
-https://github.com/Hollow-house-institute
-https://github.com/Hollow-house-institute/Hollow_House_Standards_Library/agents?author=amypbui
-https://github.com/amypbui
-https://github.com/amypbui/HHI_Career_Runtime
-https://github.com/Hollow-house-institute/Master_License_Suite
+- Organization: [Hollow House Institute](https://github.com/Hollow-house-institute)
+- Maintainer: [Amy Pierce Bui](https://github.com/amypbui)
+- License suite: [Master_License_Suite](https://github.com/Hollow-house-institute/Master_License_Suite)
 
 ---
 
