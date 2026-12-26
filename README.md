@@ -1,3 +1,12 @@
+<!-- hhi-standard-header -->
+> **Problem:** AI systems drift from their rules during execution.
+> **Answer:** Human authority is final authority, with replayable evidence. Start at the front door: [Governance_Infrastructure_Layer](https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer)
+> **One job:** Canonical standards and terminology registry.
+> **Scope:** This is the canonical standards and terminology layer; canonical architecture is Governance_Infrastructure_Layer.
+> **Author:** Amy Pierce Bui (Tokyo), behavioral data architect.
+> **Status:** Draft / sandbox evidence unless this repo states observed proof plain. Not certification, not production enforcement claim.
+> **Support:** See SUPPORT.md or GitHub Issues in this repo. **Citation:** See CITATION.cff where present. **License:** See LICENSE where present; otherwise all rights reserved pending Tokyo's license pick.
+
 > Part of Hollow House Institute governance infrastructure. Start at the front door: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer — this repo's one job: canonical standards library, scoped to standards. How humans get back control of AI: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer/blob/main/HOW_TO_GET_CONTROL_OF_AI.md
 
 ## START HERE
